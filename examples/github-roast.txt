@@ -1,0 +1,34 @@
+
+🔥 ROASTING: https://github.com
+
+Fetching page...
+Analyzing with AI...
+
+---PAGE DATA---
+Title: GitHub · Change is constant. GitHub keeps you ahead. · GitHubAmerican AirlinesDuolingoErnst and YoungFordInfoSysMercado LibreMercedes-BenzShopifyPhilipsSociété GénéraleSpotifyVodafoneAmerican AirlinesDuolingoErnst and YoungFordInfoSysMercado LibreMercedes-BenzShopifyPhilipsSociété GénéraleSpotifyVodafoneInstagramTikTokTwitch
+H1s: Search code, repositories, users, issues, pull requests..., Provide feedback, Saved searches, The future of building happens together
+CTAs: Toggle navigation, Sign in, Platform, Solutions, Resources
+---------------
+
+🔥 OVERALL SCORE: 3/10 - This landing page seems to have been designed by a committee that forgot the whole point of landing pages: to convert!
+
+💀 BIGGEST SINS:
+1. **Content Overload**: The text is a never-ending wall of jargon that leaves users feeling lost. It’s like being handed a 500-page technical manual when all you wanted was a simple guide to get started.
+2. **Lack of Clear CTA**: Multiple CTAs without any standout direction. It's as if the page is saying, "Take your pick!" but in reality, potential customers just want a clear path forward.
+3. **No Social Proof**: There’s a complete absence of testimonials or case studies that could build trust. This is a platform many people use but no one is shouting about it here.
+
+💪 WHAT'S WORKING:
+- The emphasis on AI features is timely and relevant, but it’s buried under a mountain of text and unnecessary navigation elements. The idea is solid; the execution is a mess.
+
+🛠️ FIX THESE NOW:
+1. **Simplify Your Content**: Create a concise, benefits-focused hero section. For instance, “Join millions of developers. Build smarter with AI—get started with GitHub today!” Use bullet points to highlight key features instead of lengthy paragraphs.
+  
+2. **Prioritize a Single, Clear CTA**: Choose one primary action you want users to take. Make that action—the "Sign Up Now" button—big, bold, and above the fold. Everything else should be secondary. Example: “Start Your Free Trial” prominently placed and contrasted against the background color.
+
+3. **Add Social Proof**: Feature logos of well-known companies using GitHub, along with a few succinct quotes from satisfied users. For example: “GitHub is our go-to for collaboration—it's transformed our workflow!” - [Tech Company Name]
+
+💰 MONEY LEFT ON TABLE: By implementing these fixes, you'd likely see a conversion increase of 20-50%, depending on your current traffic. If your site attracts 100,000 visitors monthly, that could translate to an additional 2,000 to 5,000 sign-ups per month. At an estimated lifetime value of $500 per user, you're leaving $1 million to $2.5 million on the table annually.
+
+---
+🔥 Roasted with AI
+
