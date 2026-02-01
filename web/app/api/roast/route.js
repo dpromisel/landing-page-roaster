@@ -111,6 +111,16 @@ Be harsh but helpful. Make it entertaining.`;
     // Generate shareable ID
     const roastId = crypto.randomBytes(6).toString('hex');
     
+    // Track the roast (fire and forget)
+    try {
+      const domain = new URL(url).hostname;
+      fetch('https://web-silk-sigma-64.vercel.app/api/stats', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ domain }),
+      }).catch(() => {});
+    } catch {}
+
     return Response.json({ 
       roast,
       url,
